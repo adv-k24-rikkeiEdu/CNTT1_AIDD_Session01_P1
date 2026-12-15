@@ -1,0 +1,39 @@
+
+> test
+> node --test
+
+✖ 09:00 ngày 07/12: chỉ T1 quá hạn (2.3463ms)
+✔ 06:30 ngày 08/12: T1 và T2 quá hạn (0.124ms)
+✔ tiêu đề đếm việc quá hạn lúc 09:00 ngày 07/12 (1.3038ms)
+✔ đánh dấu T2 đã xong, không đổi danh sách gốc (0.5309ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 3
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 87.1167
+
+✖ failing tests:
+
+test at test\filters.test.js:6:1
+✖ 09:00 ngày 07/12: chỉ T1 quá hạn (2.3463ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  'T1,T2' !== 'T1'
+  
+      at TestContext.<anonymous> (C:\Users\LEGION\Documents\Study_materials\Rikkei\V\ss1\CNTT1_AIDD_Session01_P1\ban_4\test\filters.test.js:7:10)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.start (node:internal/test_runner/test:1015:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'T1,T2',
+    expected: 'T1',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+Exit code: 1

@@ -1,0 +1,18 @@
+
+> test
+> node --test
+
+✔ 09:00 ngày 07/12: chỉ T1 quá hạn (1.2892ms)
+✔ 06:30 ngày 08/12: T1 và T2 quá hạn (0.1ms)
+✔ tiêu đề đếm việc quá hạn lúc 09:00 ngày 07/12 (1.0709ms)
+✔ đánh dấu T2 đã xong, không đổi danh sách gốc (0.4896ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 91.1976
+
+Exit code: 0
